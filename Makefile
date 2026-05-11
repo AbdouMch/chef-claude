@@ -45,3 +45,7 @@ build: ## Build for production inside the container
 
 clean: ## Stop containers and wipe node_modules volume
 	$(COMPOSE) down -v
+
+run: ## Pass the parameter "c=" to run a given command, example: make sf c=about
+	@$(eval c ?=)
+	@$(COMPOSE) exec $(SERVICE) $(c)

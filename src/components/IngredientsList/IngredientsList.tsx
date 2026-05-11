@@ -3,9 +3,14 @@ import styles from "./IngredientsList.module.css"
 type IngredientsListProps = {
     ingredients: string[]
     onGetRecipe: () => void
+    loadingRecipe?: boolean
 }
 
-export default function IngredientsList({ ingredients, onGetRecipe }: IngredientsListProps) {
+export default function IngredientsList({
+    ingredients,
+    onGetRecipe,
+    loadingRecipe,
+}: IngredientsListProps) {
     const ingredientsListItems = ingredients.map((ingredient) => (
         <li key={ingredient}>{ingredient}</li>
     ))
@@ -21,7 +26,9 @@ export default function IngredientsList({ ingredients, onGetRecipe }: Ingredient
                         <h3>Ready for a recipe?</h3>
                         <p>Generate a recipe from your list of ingredients.</p>
                     </div>
-                    <button onClick={onGetRecipe}>Get a recipe</button>
+                    <button onClick={onGetRecipe} disabled={loadingRecipe}>
+                        Get a recipe
+                    </button>
                 </div>
             )}
         </section>

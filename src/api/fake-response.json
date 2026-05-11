@@ -1,0 +1,27 @@
+{
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_01K3xFfJAur4zGoxdDcqr3kF",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+        {
+            "type": "text",
+            "text": "# Garlic Tomato Potato Soup\n\nA comforting and delicious soup that makes great use of your ingredients!\n\n## Ingredients\n\n**From your pantry:**\n- 4 medium potatoes, diced\n- 3-4 large tomatoes (or 1 can crushed tomatoes)\n- 1 onion, diced\n- 4 cloves garlic, minced\n\n**Additional ingredients:**\n- 4 cups vegetable or chicken broth\n- 2 tablespoons olive oil\n- Salt and pepper to taste\n- Fresh basil (optional, for garnish)\n\n## Instructions\n\n1. **Heat oil** in a large pot over medium heat. Add diced onion and cook until softened, about 5 minutes.\n\n2. **Add garlic** and cook for another minute until fragrant.\n\n3. **Add potatoes** and stir to coat with oil. Cook for 3-4 minutes.\n\n4. **Add tomatoes** and broth. Bring to a boil, then reduce heat and simmer for 20-25 minutes until potatoes are tender.\n\n5. **Season** with salt and pepper to taste.\n\n6. **Serve** hot, optionally garnished with fresh basil if you have it on hand.\n\n**Serves:** 4 | **Time:** ~35 minutes\n\nThis is a perfect starter soup that's hearty, warming, and lets the flavors of your fresh ingredients shine through!"
+        }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+        "input_tokens": 115,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 336,
+        "service_tier": "standard",
+        "inference_geo": "not_available"
+    }
+}

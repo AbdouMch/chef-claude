@@ -31,6 +31,10 @@
     cursor: pointer;
 }
 
+.getRecipeContainer button:disabled {
+    background: #9d9b9b;
+}
+
 .ingredientsList {
     margin-bottom: 48px;
 }

@@ -12,8 +12,10 @@
         "format": "prettier --write src/"
     },
     "dependencies": {
+        "@anthropic-ai/sdk": "^0.95.2",
         "react": "^19.2.5",
-        "react-dom": "^19.2.5"
+        "react-dom": "^19.2.5",
+        "react-markdown": "^8.0.7"
     },
     "devDependencies": {
         "@eslint/js": "^10.0.1",
@@ -35,7 +37,12 @@
         "vite": "^8.0.10"
     },
     "lint-staged": {
-      "**/*.{ts,tsx}": ["eslint --fix", "prettier --write"],
-      "**/*.{json,css,md}": ["prettier --write"]
+        "**/*.{ts,tsx}": [
+            "eslint --fix",
+            "prettier --write"
+        ],
+        "**/*.{json,css,md}": [
+            "prettier --write"
+        ]
     }
 }
