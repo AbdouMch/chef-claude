@@ -1,0 +1,13 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Inter, sans-serif;
+    background-color: #fafaf8;
+}
+
+main {
+    padding: 30px 30px 10px;
+}
