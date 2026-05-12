@@ -4,6 +4,7 @@ services:
         working_dir: /app
         ports:
             - "${HOST_PORT}:${CONTAINER_PORT}"
+            - "${HOST_PREVIEW_PORT}:${CONTAINER_PREVIEW_PORT}"
         volumes:
             - .:/app
         command: sh -c "[ -f package.json ] && npm install && npm run dev -- --host --port ${CONTAINER_PORT} || tail -f /dev/null"

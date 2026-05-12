@@ -35,6 +35,53 @@ make logs   # tail the dev server
 make down   # stop
 ```
 
-## Project status
+## Self-hosting on a local server (Raspberry Pi, home lab, etc.)
 
-Active — Claude API integration in progress.
+The production setup uses a multi-stage Docker build (Node compiles the app, nginx serves it). No Node process runs at runtime — just a small nginx container.
+
+### Prerequisites
+
+- Docker installed on the server
+- Git
+- A way to reach the server on your network (Tailscale, local IP, etc.)
+
+### First-time setup
+
+```bash
+git clone <repo-url>
+cd chef-claude
+
+# Infrastructure config (port, Node version, etc.)
+cp docker.env-example docker.env
+# Edit HOST_PORT to a free port on your server (e.g. 8082)
+
+# App secrets
+cp env-example .env
+# Add your real VITE_ANTHROPIC_API_KEY
+```
+
+> **Note:** `VITE_` variables are baked into the JS bundle at build time. The key will be visible in the browser to anyone who can reach the app — keep it behind a VPN or firewall.
+
+### Build and start
+
+```bash
+make prod-build   # builds the Docker image (a few minutes on first run)
+make prod-up      # starts nginx, restarts automatically on reboot
+```
+
+The app is now available at `http://<server-ip>:<HOST_PORT>`.
+
+### Updating
+
+```bash
+git pull
+make prod-build   # rebuild the image with the new code
+make prod-up      # recreate the container
+```
+
+### Useful commands
+
+```bash
+make prod-logs    # tail nginx logs
+make prod-down    # stop the container
+```
