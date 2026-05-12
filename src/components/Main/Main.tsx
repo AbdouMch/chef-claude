@@ -7,8 +7,7 @@ import IngredientsList from "@/components/IngredientsList"
 import ClaudeRecipe from "@/components/ClaudeRecipe"
 
 export default function Main() {
-    // TODO relace with emptyList
-    const [ingredients, setIngredients] = useState<string[]>(["Tomatoes", "Potatoes", "Garlic"])
+    const [ingredients, setIngredients] = useState<string[]>([])
     const [recipe, setRecipe] = useState<null | string>(null)
     const [loadingRecipe, setLoadingRecipe] = useState<boolean>(false)
 
