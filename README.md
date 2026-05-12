@@ -51,9 +51,10 @@ The production setup uses a multi-stage Docker build (Node compiles the app, ngi
 git clone <repo-url>
 cd chef-claude
 
-# Infrastructure config (port, Node version, etc.)
+# Infrastructure config (port, Node version, certs path, etc.)
 cp docker.env-example docker.env
-# Edit HOST_PORT to a free port on your server (e.g. 8082)
+# Edit HOST_PORT — use 443 if available, or any free port (e.g. 8443)
+# CERTS_PATH should match where you store the SSL certs
 
 # App secrets
 cp env-example .env
